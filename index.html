@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <title>Lower Third</title>
+        <link rel="stylesheet" href="assets/css/main/index.css"/>
+    </head>
+    <body>
+        <div class="lower-third hidden" style="width: 80vw; height: 7.5vw; position: absolute; bottom: calc(5vh + 2.5em)">
+            <div class="sheet bottom-sheet">
+                <div class="bottom-layer bottom-layer-1">
+                    <div class="bottom-layer bottom-layer-2">
+                        <div class="bottom-layer bottom-layer-3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sheet top-sheet">
+                <div class="top-layer top-layer-1"><div class="top-layer top-layer-2"><div class="top-layer top-layer-3">
+                    <div class="accent"></div>
+                    <div class="lower-third-contents">
+                        <div class="single">
+                            <div class="headline">
+                                <span class="text"></span>
+                            </div>
+                        </div>
+                        <div class="double">
+                            <div class="headline">
+                                <span class="text"></span>
+                            </div>
+                            <div class="subheadline">
+                                <span class="text"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div></div></div>
+            </div>
+        </div>
+        <div class="now-playing-bar">
+            <div class="segment segment-left">
+                <span class="time">04:44</span>
+                &nbsp;
+                <span class="timezone">WIB</span>
+            </div>
+            <div class="segment segment-right">
+                <span class="now-playing">Ngadem Lur!</span>
+            </div>
+        </div>
+        <div class="qrcode">
+            <div class="upper">
+                <div id="qrcode"></div>
+            </div>
+            <div class="lower">
+                <img src="assets/images/sticker_text.svg" aria-hidden="true">
+            </div>
+        </div>
+        <div class="logo">
+            <img src="assets/images/channel_overlay_logo.svg"/>
+            <div class="live-label"><span>Langsung</span><div class="live-location"></div></div>
+        </div>
+        <script src="assets/js/jquery/index.js"></script>
+        <script src="assets/js/qrcode/index.js"></script>
+        <script src="assets/js/main/index.js"></script>
+    </body>
+</html>

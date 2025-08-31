@@ -1,0 +1,86 @@
+.now-playing-bar {
+    position: absolute;
+    left: 0;
+    height: 1.78rem;
+    display: flex;
+    flex-direction: row;
+    transform-origin: top left;
+    transform: skewX(-15deg);
+    font-size: 1rem;
+}
+
+.now-playing-bar::before {
+    content: "";
+    background-color: var(--accent-color);
+    width: 5.2679vw;
+}
+
+.now-playing-bar .segment {
+    padding: 0.125rem 1rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    background-color: var(--background-color);
+    color: var(--on-background);
+    overflow: hidden;
+}
+
+.now-playing-bar .segment > * {
+    transform: skewX(15deg);
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.now-playing-bar .segment-left {
+    width: 8rem;
+    border-right: 0.25rem solid var(--accent-color);
+    justify-content: center;
+}
+
+.now-playing-bar .time {
+    font-weight: 800;
+}
+.now-playing-bar .timezone {
+    font-weight: 600;
+}
+
+.now-playing-bar .segment-right {
+    width: 20rem;
+    color: var(--on-accent-color-darker);
+    background-color: var(--accent-color-darker);
+    font-weight: 600;
+    transition: width 250ms, padding-left 250ms, padding-right 250ms;
+}
+
+.now-playing-bar.animate-in .segment-right .now-playing {
+    animation: contents-in 250ms ease-out;
+    animation-fill-mode: both;
+}
+
+.now-playing-bar.animate-out .segment-right .now-playing {
+    animation: contents-out 250ms ease-out;
+    animation-fill-mode: both;
+}
+
+.now-playing-bar.collapsed .segment-right {
+    width: 0rem;
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
+@keyframes contents-in {
+    from {
+        margin-left: -2em;
+        opacity: 0;
+    } to {
+        margin-left: 0em;
+        opacity: 1;
+    }
+}
+@keyframes contents-out {
+    from {
+        opacity: 1;
+    } to {
+        opacity: 0;
+    }
+}
