@@ -1,0 +1,226 @@
+
+.lower-third.lower-third-hidden {
+    visibility: hidden;
+}
+
+.lower-third .sheet {
+    position: absolute;
+    width: 96.25%;
+    height: 92.25%;
+    transform: skewX(-15deg);
+}
+
+.lower-third .top-sheet {
+    top: 0;
+    left: 0;
+    transform-origin: bottom left;
+}
+.lower-third .bottom-sheet {
+    bottom: 0;
+    right: 0;
+    transform-origin: top right;
+}
+
+.lower-third .top-layer,
+.lower-third .bottom-layer {
+    width: 100%;
+    height: 100%;
+    animation-fill-mode: both;
+    animation-timing-function: ease-out;
+}
+
+.lower-third .top-layer-1 {
+    background-color: var(--accent-color-darker);
+}
+.lower-third .top-layer-2 {
+    background-color: var(--accent-color);
+}
+.lower-third .top-layer-3 {
+    background-color: var(--background-color);
+    background-image: linear-gradient(90deg, var(--background-color), var(--background-color-light));
+}
+
+.lower-third.animate-in .top-layer {
+    animation-name: top-layer-in;
+    animation-duration: 300ms;
+}
+.lower-third.animate-in .top-layer-1 {
+    animation-delay: 100ms;
+}
+.lower-third.animate-in .top-layer-2 {
+    animation-delay: 200ms;
+}
+.lower-third.animate-in .top-layer-3 {
+    animation-delay: 300ms;
+}
+
+.lower-third.animate-out .top-layer {
+    animation-name: top-layer-out;
+    animation-duration: 300ms;
+}
+.lower-third.animate-out .top-layer-1 {
+    animation-delay: 300ms;
+}
+.lower-third.animate-out .top-layer-2 {
+    animation-delay: 200ms;
+}
+.lower-third.animate-out .top-layer-3 {
+    animation-delay: 100ms;
+}
+
+.lower-third .bottom-layer-1 {
+    background-color: var(--background-color-light);
+}
+.lower-third .bottom-layer-2 {
+    background-color: var(--background-color);
+}
+.lower-third .bottom-layer-3 {
+    background-color: var(--background-color-dark);
+}
+
+.lower-third.animate-in .bottom-layer {
+    animation-name: bottom-layer-in;
+    animation-duration: 300ms;
+}
+.lower-third.animate-in .bottom-layer-1 {
+    animation-delay: 100ms;
+}
+.lower-third.animate-in .bottom-layer-2 {
+    animation-delay: 200ms;
+}
+.lower-third.animate-in .bottom-layer-3 {
+    animation-delay: 300ms;
+}
+
+.lower-third.animate-out .bottom-layer {
+    animation-name: bottom-layer-out;
+    animation-duration: 300ms;
+}
+.lower-third.animate-out .bottom-layer-1 {
+    animation-delay: 300ms;
+}
+.lower-third.animate-out .bottom-layer-2 {
+    animation-delay: 200ms;
+}
+.lower-third.animate-out .bottom-layer-3 {
+    animation-delay: 100ms;
+}
+
+.lower-third .accent {
+    width: 1.625%;
+    height: 100%;
+    float: left;
+    background-color: var(--accent-color);
+}
+
+.lower-third .lower-third-contents {
+    float: right;
+    width: 98.375%;
+    height: 100%;
+    overflow: hidden;
+    color: var(--on-background);
+}
+
+.lower-third .lower-third-contents .layout {
+    width: 100%;
+    height: 100%;
+    padding: 0.375em 1.5em;
+    display: flex;
+    visibility: hidden;
+    flex-direction: column;
+    justify-content: center;
+    transform: skewX(15deg);
+    transform-origin: center;
+}
+.lower-third.single .lower-third-contents .single,
+.lower-third.double .lower-third-contents .double {
+    visibility: visible;
+}
+
+.lower-third-contents .text {
+    display: block;
+    line-height: normal;
+    white-space: nowrap;
+    transform-origin: left;
+}
+.lower-third-contents .single .headline .text {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.lower-third-contents .double .headline .text {
+    font-size: 2em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.lower-third-contents .double .subheadline .text {
+    font-size: 1.275em;
+    font-weight: 600;
+}
+
+.lower-third-contents.animate-in > * > * {
+    animation-name: contents-in;
+    animation-duration: 250ms;
+    animation-fill-mode: both;
+    animation-timing-function: ease-out;
+}
+
+.lower-third-contents.animate-out > * > * {
+    animation-name: contents-out;
+    animation-duration: 250ms;
+    animation-fill-mode: both;
+    animation-timing-function: ease-out;
+}
+
+@keyframes top-layer-in {
+    from {
+        margin-right: auto;
+        width: 0%;
+    } to {
+        margin-right: auto;
+        width: 100%
+    }
+}
+@keyframes top-layer-out {
+    from {
+        margin-left: auto;
+        width: 100%;
+    } to {
+        margin-left: auto;
+        width: 0%
+    }
+}
+@keyframes bottom-layer-in {
+    from {
+        margin-left: auto;
+        width: 0%;
+    } to {
+        margin-left: auto;
+        width: 100%
+    }
+}
+@keyframes bottom-layer-out {
+    from {
+        margin-right: auto;
+        width: 100%;
+    } to {
+        margin-right: auto;
+        width: 0%
+    }
+}
+@keyframes contents-in {
+    from {
+        margin-left: -4em;
+        opacity: 0;
+    } to {
+        margin-left: 0em;
+        opacity: 1;
+    }
+}
+@keyframes contents-out {
+    from {
+        opacity: 1;
+    } to {
+        opacity: 0;
+    }
+}

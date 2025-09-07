@@ -1,0 +1,28 @@
+.lower-third .vector-drawing {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 96.25%;
+    height: 92.25%;
+    transform: skewX(-15deg);
+    transform-origin: bottom left;
+}
+
+.lower-third .vector-drawing .stroke {
+    fill: none;
+    stroke-width: 6px;
+    transition: stroke-dashoffset 300ms linear;
+}
+
+.lower-third .vector-drawing .stroke-1 {
+    stroke: var(--accent-color);
+    transition-delay: 50ms;
+}
+.lower-third .vector-drawing .stroke-2 {
+    stroke: var(--on-accent-color-darker);
+    transition-delay: 150ms;
+}
+.lower-third .vector-drawing .stroke-3 {
+    stroke: var(--accent-color-light);
+    transition-delay: 250ms;
+}

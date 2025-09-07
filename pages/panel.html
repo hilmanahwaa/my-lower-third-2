@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <title>Lower Third Panel</title>
+        <link rel="stylesheet" href="../bootstrap/bootstrap.css"/>
+        <link rel="stylesheet" href="../bootstrap/bootstrap-reboot.css"/>
+        <link rel="stylesheet" href="../bootstrap-icons.css"/>
+        <link rel="stylesheet" href="../panel.css"/>
+    </head>
+    <body>
+        <ul class="nav nav-pills px-2 pt-2 mb-1 flex-nowrap" id="main-tab-bar" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button type="button" aria-selected="true" class="nav-link text-nowrap active" href="#" id="lower-third-tab" data-toggle="tab" data-target="#lower-third-tab-content">Lower 3rd</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button type="button" aria-selected="false" class="nav-link text-nowrap " href="#" id="now-playing-tab" data-toggle="tab" data-target="#now-playing-tab-content">Prog</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button type="button" aria-selected="false" class="nav-link text-nowrap " href="#" id="live-tab" data-toggle="tab" data-target="#live-tab-content">Live</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button type="button" aria-selected="false" class="nav-link text-nowrap " href="#" id="qrcode-tab" data-toggle="tab" data-target="#qrcode-tab-content">QR</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button type="button" aria-selected="false" class="nav-link text-nowrap " href="#" id="backend-tab" data-toggle="tab" data-target="#backend-tab-content">Backend</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="main-tab-content">
+            <div class="tab-pane active" id="lower-third-tab-content" role="tabpanel" aria-labelledby="lower-third-tab">
+                <div>
+                    <div class="btn-group btn-group-sm mb-2 w-100" style="position: relative;">
+                        <button type="button" class="btn btn-outline-secondary px-1 py-0 w-100" id="show-lower-third-preset-editor" data-toggle="collapse" data-target="#lower-third-preset-editor" aria-expanded="false" aria-controls="lower-third-preset-editor">Add/Edit/Remove Preset</button>
+                    </div>
+                    <form class="card card-body mb-2 shadow collapse preset-editor" id="lower-third-preset-editor">
+                        <div class="px-2 py-2">
+                            <div class="form-group mb-2">
+                                <div class="input-group">
+                                    <input type="text" class="form-control form-control-sm" id="lower-third-headline" placeholder="Headline">
+                                    <div class="input-group-append">
+                                        <button class="btn btn-outline-secondary clear" type="button" id="clear-lower-third-headline"><i class="bi bi-x"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group mb-2">
+                                <div class="input-group">
+                                    <input type="text" class="form-control form-control-sm" id="lower-third-subheadline" placeholder="Subheadline">
+                                    <div class="input-group-append">
+                                        <button class="btn btn-outline-secondary clear" type="button" id="clear-lower-third-subheadline"><i class="bi bi-x"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btn-toolbar justify-content-between" role="toolbar">
+                                <div class="btn-group btn-group-sm" role="group">
+                                    <button type="button" class="btn btn-outline-secondary" id="lower-third-preset-update" aria-label="Update Lower Third Preset to Match Backend's"><i class="bi bi-arrow-clockwise"></i> Update</button>
+                                </div>
+                                <div class="btn-group btn-group-sm" role="group">
+                                    <button type="submit" class="btn btn-primary" id="lower-third-preset-change" aria-label="Change Lower Third Preset"><i class="bi bi-pencil-square"></i> Change</button>
+                                    <button type="button" class="btn btn-secondary" id="lower-third-preset-add" aria-label="Add Lower Third Preset"><i class="bi bi-plus-lg"></i></button>
+                                    <button type="button" class="btn btn-danger" id="lower-third-preset-remove" aria-label="Remove Lower Third Preset"><i class="bi bi-dash-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="list-group" id="lower-third-presets">
+                </div>
+            </div>
+            <div class="tab-pane" id="now-playing-tab-content" role="tabpanel" aria-labelledby="now-playing-tab">
+                <div>
+                    <div class="btn-group btn-group-sm mb-2 w-100" style="position: relative;">
+                        <button type="button" class="btn btn-outline-secondary px-1 py-0 w-100" class="show-now-playing-preset-editor" data-toggle="collapse" data-target="#now-playing-preset-editor" aria-expanded="false" aria-controls="now-playing-preset-editor">Add/Edit/Remove Preset</button>
+                    </div>
+                    <form class="card card-body mb-2 shadow collapse preset-editor" id="now-playing-preset-editor">
+                        <div class="px-2 py-2">
+                            <div class="form-group mb-2">
+                                <div class="input-group">
+                                    <input type="text" class="form-control form-control-sm" id="program-name" placeholder="What are we broadcasting?">
+                                    <div class="input-group-append">
+                                        <button class="btn btn-outline-secondary clear" type="button" id="clear-program-name"><i class="bi bi-x"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btn-toolbar justify-content-between" role="toolbar">
+                                <div class="btn-group btn-group-sm" role="group">
+                                    <button type="button" class="btn btn-outline-secondary" id="now-playing-preset-update" aria-label="Update Program Name to Match Backend's"><i class="bi bi-arrow-clockwise"></i> Update</button>
+                                </div>
+                                <div class="btn-group btn-group-sm" role="group">
+                                    <button type="submit" class="btn btn-primary" id="now-playing-preset-change" aria-label="Change Now Playing Preset"><i class="bi bi-pencil-square"></i> Change</button>
+                                    <button type="button" class="btn btn-secondary" id="now-playing-preset-add" aria-label="Add Now Playing Preset"><i class="bi bi-plus-lg"></i></button>
+                                    <button type="button" class="btn btn-danger" id="now-playing-preset-remove" aria-label="Remove Now Playing Preset"><i class="bi bi-dash-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="list-group" id="now-playing-presets">
+                </div>
+            </div>
+            <div class="tab-pane" id="live-tab-content" role="tabpanel" aria-labelledby="live-tab">
+                <div class="btn-group btn-group-sm mb-2 w-100" style="position: relative;">
+                    <button type="button" class="btn btn-outline-danger px-1 py-0 w-100" id="toggle-on-live">On Live: <span class="state">off</span></button>
+                </div>
+                <form class="form-group mb-2">
+                    <label for="live-location">Change live location:</label>
+                    <div class="input-group">
+                        <input type="text" class="form-control form-control-sm" id="live-location">
+                        <div class="input-group-append">
+                            <button class="btn btn-outline-secondary clear" type="submit" id="clear-live-location"><i class="bi bi-x"></i></button>
+                        </div>
+                    </div>
+                </form>
+                <div class="btn-toolbar justify-content-between" role="toolbar">
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" class="btn btn-outline-secondary" id="live-location-update" aria-label="Update Live Location"><i class="bi bi-arrow-clockwise"></i> Update</button>
+                    </div>
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" class="btn btn-primary" id="live-location-change" aria-label="Change Live Location"><i class="bi bi-pencil-square"></i> Change</button>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="qrcode-tab-content" role="tabpanel" aria-labelledby="qrcode-tab">
+                <div class="form-group mb-2">
+                    <label for="backend-server">Change QR code sticker:</label>
+                    <div class="input-group">
+                        <input type="url" class="form-control form-control-sm" id="qrcode">
+                        <div class="input-group-append">
+                            <button class="btn btn-outline-secondary clear" type="button" id="clear-qrcode"><i class="bi bi-x"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-toolbar justify-content-between" role="toolbar">
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" class="btn btn-outline-secondary" id="update-qrcode" aria-label="Update QR Code Sticker"><i class="bi bi-arrow-clockwise"></i> Update</button>
+                    </div>
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" class="btn btn-primary" id="change-qrcode" aria-label="Change QR Code Sticker"><i class="bi bi-pencil-square"></i> Change</button>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="backend-tab-content" role="tabpanel" aria-labelledby="backend-tab">
+                <div class="form-group mb-2">
+                    <label for="backend-server">Backend server:</label>
+                    <input type="url" class="form-control form-control-sm" id="backend-server">
+                </div>
+                <div class="form-group mb-2">
+                    <label for="backend-server">API key:</label>
+                    <input type="password" class="form-control form-control-sm" id="api-key">
+                </div>
+                <div class="btn-toolbar justify-content-end" role="toolbar">
+                    <div class="btn-group btn-group-sm mr-2" role="group">
+                        <button type="button" class="btn btn-danger" id="reload-window">Reload Window</button>
+                    </div>
+                    <div class="btn-group btn-group-sm" role="group">
+                        <button type="button" class="btn btn-primary" id="apply-backend-changes">Change</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="../jquery.js"></script>
+        <script src="../bootstrap/bootstrap.bundle.js"></script>   
+        <script src="../panel.js"></script>
+        <script>
+
+        </script>
+    </body>
+</html>

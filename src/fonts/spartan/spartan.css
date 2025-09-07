@@ -1,0 +1,56 @@
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 100;
+	src: url(spartan-thin.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 200;
+	src: url(spartan-extralight.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 300;
+	src: url(spartan-light.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 400;
+	src: url(spartan.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 500;
+	src: url(spartan-medium.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 600;
+	src: url(spartan-semibold.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 700;
+	src: url(spartan-bold.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 800;
+	src: url(spartan-extrabold.woff) format("woff");
+}
+
+@font-face {
+	font-family: "Spartan";
+	font-weight: 900;
+	src: url(spartan-black.woff) format("woff");
+	font-display: swap;
+}
+

@@ -1,0 +1,114 @@
+* {
+    scrollbar-width: thin;
+    box-sizing: border-box;
+}
+
+:root, body, html {
+    font: 9pt system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+body {
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+#main-tab-bar {
+    flex-shrink: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+#main-tab-bar .nav-item > * {
+    padding: 0.125em 0.5em;
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#main-tab-content {
+    height: 100%;
+    flex-grow: 0;
+    flex-shrink: 1;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+#main-tab-content > .tab-pane {
+    width: 100%;
+    height: 100%;
+    padding: 6px;
+    flex-direction: column;
+}
+
+#main-tab-content > .tab-pane.active {
+    display: flex;
+}
+
+#main-tab-content > .tab-pane > .list-group {
+    height: 100%;
+    flex: 1 1;
+    overflow: auto;
+}
+
+.preset-editor, .qrcode-editor {
+    padding: 0;
+    width: 90%;
+    margin: auto;
+    position: absolute;
+    z-index: 10;
+}
+
+label {
+    font-size: 10.5px;
+}
+
+.form-check {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.list-group > .list-group-item {
+    padding: 0.5rem 1rem
+}
+
+.form-control-sm, .clear {
+    padding: 0.0625rem 0.5rem;
+}
+
+.form-control-sm {
+    font-size: 11px;
+}
+
+.lower-third-preset,
+.now-playing-preset {
+    display: flex;
+    flex-direction: row;
+}
+
+.lower-third-preset::before,
+.now-playing-preset::before {
+    content: "\f4f4";
+    display: inline-block;
+    visibility: hidden;
+    margin-left: -4px;
+    margin-right: 4px;
+    font-family: bootstrap-icons !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    vertical-align: -.125em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.lower-third-preset.sent::before,
+.now-playing-preset.sent::before {
+    visibility: visible;
+}

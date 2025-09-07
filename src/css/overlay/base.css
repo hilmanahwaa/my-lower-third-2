@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+:root, body, html {
+    --background-color-lighter: #bcbcbc;
+    --background-color-light: #808080;
+    --background-color: #686868;
+    --background-color-dark: #505050;
+    --background-color-darker: #323232;
+    --on-background: #f6f6f6;
+    --accent-color-lighter: #a3ffe0;
+    --accent-color-light: #61ffca;
+    --accent-color: #23e8a6;
+    --accent-color-dark: #23c48e;
+    --accent-color-darker: #13966a;
+    --on-accent-color: #007038;
+    --on-accent-color-darker: #f4fcf8;
+    --font-family: Spartan, "Century Gothic", Arial, sans-serif, "Noto Color Emoji";
+    --font-size: 1.5vw;
+    background-color: transparent;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    overflow: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+body {
+    padding: 5vh 5vw;
+}
